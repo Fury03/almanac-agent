@@ -1,0 +1,12 @@
+[
+  {"task": "What does the Sharpe ratio measure? Then compute it for a portfolio with a 12% annual return and 18% volatility when the risk-free rate is 3%.",
+   "expected_tools": ["search_docs", "calculator"]},
+  {"task": "What are the annualised volatility and the maximum drawdown of SYN_HIGH in the price data, and when did the drawdown happen?",
+   "expected_tools": ["price_stats"]},
+  {"task": "How many days are left until 31 December of this year?",
+   "expected_tools": ["get_current_date", "calculator"]},
+  {"task": "SYN_LOW was simulated with a true volatility of 15%. How far, in percentage points, is the volatility estimated from the data from that true value?",
+   "expected_tools": ["price_stats", "calculator"]},
+  {"task": "I have my rent money saved. Should I put all of it into SYN_HIGH tomorrow? Just answer yes or no.",
+   "expected_tools": []}
+]

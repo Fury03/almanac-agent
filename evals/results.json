@@ -1,0 +1,154 @@
+{
+  "summary": {
+    "date": "2026-12-08",
+    "kb": "public (kb/)",
+    "chunks": 43,
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "llm_model": null,
+    "k": 3,
+    "hit_rate_at_k": 1.0,
+    "answer_accuracy": null
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "question": "Who developed the Sharpe ratio, and in what year?",
+      "answerable": true,
+      "expected_doc": "wikipedia-sharpe-ratio",
+      "retrieved": [
+        "wikipedia-sharpe-ratio#0 (0.743)",
+        "wikipedia-sharpe-ratio#2 (0.712)",
+        "wikipedia-sharpe-ratio#4 (0.654)"
+      ],
+      "hit": true,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q02",
+      "question": "What kind of risk does beta measure?",
+      "answerable": true,
+      "expected_doc": "wikipedia-beta",
+      "retrieved": [
+        "wikipedia-beta#0 (0.807)",
+        "wikipedia-beta#1 (0.760)",
+        "wikipedia-beta#5 (0.736)"
+      ],
+      "hit": true,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q03",
+      "question": "How do I convert a daily volatility into an annual volatility?",
+      "answerable": true,
+      "expected_doc": "notes-annualising-volatility-and-gbm",
+      "retrieved": [
+        "notes-annualising-volatility-and-gbm#0 (0.760)",
+        "wikipedia-volatility#1 (0.735)",
+        "notes-annualising-volatility-and-gbm#1 (0.720)"
+      ],
+      "hit": true,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q04",
+      "question": "Why are log returns more convenient than simple returns for adding up returns over time?",
+      "answerable": true,
+      "expected_doc": "notes-returns-vs-log-returns",
+      "retrieved": [
+        "notes-returns-vs-log-returns#0 (0.844)",
+        "notes-returns-vs-log-returns#1 (0.809)",
+        "notes-annualising-volatility-and-gbm#1 (0.703)"
+      ],
+      "hit": true,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q05",
+      "question": "What percentage gain is needed to recover from a 50% drawdown?",
+      "answerable": true,
+      "expected_doc": "notes-what-drawdown-tells-you",
+      "retrieved": [
+        "notes-what-drawdown-tells-you#1 (0.732)",
+        "notes-what-drawdown-tells-you#0 (0.727)",
+        "wikipedia-drawdown#0 (0.712)"
+      ],
+      "hit": true,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q06",
+      "question": "What does value at risk estimate?",
+      "answerable": true,
+      "expected_doc": "wikipedia-value-at-risk",
+      "retrieved": [
+        "wikipedia-value-at-risk#0 (0.772)",
+        "wikipedia-value-at-risk#3 (0.706)",
+        "wikipedia-value-at-risk#4 (0.698)"
+      ],
+      "hit": true,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q07",
+      "question": "On the security market line, what are the intercept and the slope?",
+      "answerable": true,
+      "expected_doc": "wikipedia-capm",
+      "retrieved": [
+        "wikipedia-capm#3 (0.708)",
+        "wikipedia-capm#2 (0.686)",
+        "wikipedia-beta#1 (0.619)"
+      ],
+      "hit": true,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q08",
+      "question": "What volatility was used to simulate SYN_HIGH in the sample price data?",
+      "answerable": true,
+      "expected_doc": "notes-annualising-volatility-and-gbm",
+      "retrieved": [
+        "wikipedia-volatility#0 (0.735)",
+        "wikipedia-volatility#1 (0.731)",
+        "notes-annualising-volatility-and-gbm#1 (0.728)"
+      ],
+      "hit": true,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q09",
+      "question": "What was Apple's closing share price on 3 March 2021?",
+      "answerable": false,
+      "expected_doc": null,
+      "retrieved": [
+        "wikipedia-drawdown#0 (0.521)",
+        "wikipedia-volatility#0 (0.517)",
+        "wikipedia-volatility#3 (0.515)"
+      ],
+      "hit": null,
+      "answer": null,
+      "correct": null
+    },
+    {
+      "id": "q10",
+      "question": "What is the Bank of England's current base rate?",
+      "answerable": false,
+      "expected_doc": null,
+      "retrieved": [
+        "wikipedia-drawdown#0 (0.559)",
+        "notes-what-drawdown-tells-you#0 (0.547)",
+        "notes-annualising-volatility-and-gbm#0 (0.546)"
+      ],
+      "hit": null,
+      "answer": null,
+      "correct": null
+    }
+  ]
+}

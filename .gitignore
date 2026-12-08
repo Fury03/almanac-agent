@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Built vector indexes (rebuilt automatically from kb/)
+.index*/
+
+# Private study material: copyrighted, used locally only, never committed
+kb_private/
+evals/results_with_private.*
+
+# Downloaded market data: providers restrict redistribution
+data/downloaded/

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q01",
+    "question": "Who developed the Sharpe ratio, and in what year?",
+    "expected_doc": "wikipedia-sharpe-ratio",
+    "must_contain": ["developed it in 1966"],
+    "answer_keywords": [["Sharpe"], ["1966"]]
+  },
+  {
+    "id": "q02",
+    "question": "What kind of risk does beta measure?",
+    "expected_doc": "wikipedia-beta",
+    "must_contain": ["systematic risk"],
+    "answer_keywords": [["systematic", "market risk", "non-diversifiable"]]
+  },
+  {
+    "id": "q03",
+    "question": "How do I convert a daily volatility into an annual volatility?",
+    "expected_doc": "notes-annualising-volatility-and-gbm",
+    "must_contain": ["\\sqrt{252}"],
+    "answer_keywords": [["252"], ["square root", "sqrt", "√"]]
+  },
+  {
+    "id": "q04",
+    "question": "Why are log returns more convenient than simple returns for adding up returns over time?",
+    "expected_doc": "notes-returns-vs-log-returns",
+    "must_contain": ["telescope"],
+    "answer_keywords": [["sum", "add"]]
+  },
+  {
+    "id": "q05",
+    "question": "What percentage gain is needed to recover from a 50% drawdown?",
+    "expected_doc": "notes-what-drawdown-tells-you",
+    "must_contain": ["a 50% drawdown needs a 100% gain"],
+    "answer_keywords": [["100%", "100 %", "100 percent"]]
+  },
+  {
+    "id": "q06",
+    "question": "What does value at risk estimate?",
+    "expected_doc": "wikipedia-value-at-risk",
+    "must_contain": ["how much a set of investments might lose"],
+    "answer_keywords": [["lose", "loss"], ["probability", "confidence"]]
+  },
+  {
+    "id": "q07",
+    "question": "On the security market line, what are the intercept and the slope?",
+    "expected_doc": "wikipedia-capm",
+    "must_contain": ["intercept is the nominal risk-free rate"],
+    "answer_keywords": [["risk-free"], ["premium"]]
+  },
+  {
+    "id": "q08",
+    "question": "What volatility was used to simulate SYN_HIGH in the sample price data?",
+    "expected_doc": "notes-annualising-volatility-and-gbm",
+    "must_contain": ["SYN_HIGH"],
+    "answer_keywords": [["35%", "35 %", "0.35"]]
+  },
+  {
+    "id": "q09",
+    "question": "What was Apple's closing share price on 3 March 2021?",
+    "expected_doc": null,
+    "must_contain": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q10",
+    "question": "What is the Bank of England's current base rate?",
+    "expected_doc": null,
+    "must_contain": [],
+    "answer_keywords": []
+  }
+]

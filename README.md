@@ -169,7 +169,7 @@ Every document, link and licence is listed in [SOURCES.md](SOURCES.md). OpenStax
 
 ## Private study material
 
-For my own non-commercial practice I also index study material I have access to: ActEd CT2 (2007) and CT4 (2009) combined materials packs, CT2 study notes (chapters 4, 5, 15), ACS 410 Actuarial Statistics and Mortality lecture notes (Dr. L. A. Ajijola), WorldQuant University Financial Markets modules 1 and 2, a Lecture 16 handout on arbitrage and forward contracts, and handwritten notes on duration, convexity and immunisation. All rights remain with their authors and publishers. **None of these files are in this repository**, and this project does not grant any right to use them.
+For my own non-commercial practice I also index study material I have access to: ActEd CT2 (2007) and CT4 (2009) combined materials packs, CT2 study notes (chapters 4, 5, 15), ACS 410 Actuarial Statistics and Mortality lecture notes, WorldQuant University Financial Markets modules 1 and 2, a Lecture 16 handout on arbitrage and forward contracts, and handwritten notes on duration, convexity and immunisation. All rights remain with their authors and publishers. **None of these files are in this repository**, and this project does not grant any right to use them.
 
 To use your own material, put PDFs, Markdown or text files in `kb_private/` (git-ignored). The app indexes that folder automatically, and the API marks chunks from it with `"private": true`. Scanned PDFs have no text layer: run `python scripts/ocr_pdf.py scan.pdf kb_private/scan.txt` first (needs `tesseract`). OCR does not read handwriting well, so transcribe handwritten notes by hand. Set `ALMANAC_USE_PRIVATE_KB=0` to leave the folder out.
 

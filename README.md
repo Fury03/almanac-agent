@@ -101,9 +101,10 @@ Recorded results are in [evals/results.md](evals/results.md):
 | Metric | Result |
 |---|---|
 | Hit rate @ 3 (8 answerable questions, public KB, 43 chunks) | **8 / 8** |
+| Hit rate @ 3 with the private material also indexed (2,232 chunks) | **8 / 8** (q08 only just: rank 3, score 0.728 vs 0.735) |
 | Answers correct (10 questions, including the 2 "I don't know" cases) | not yet recorded: run `python evals/run_eval.py` with an API key |
 
-Answers are graded automatically: an answer is correct if it contains the expected keywords, and an unanswerable question is correct only if the answer is "I don't know". Read the answers in the report and correct any grade that is wrong. The committed eval uses only the public knowledge base, so anyone who clones the repo can reproduce it. `--with-private` repeats it with your private material indexed, which shows whether a much larger and noisier index pushes the right chunk out of the top 3.
+Answers are graded automatically: an answer is correct if it contains the expected keywords, and an unanswerable question is correct only if the answer is "I don't know". Read the answers in the report and correct any grade that is wrong. The committed eval uses only the public knowledge base, so anyone who clones the repo can reproduce it. `--with-private` repeats it with your private material indexed, which shows whether a much larger and noisier index pushes the right chunk out of the top 3. With the private material indexed, the two unanswerable questions retrieve ActEd CT2 chunks; for q10, 2007-era passages about the Bank of England. That is a trap worth watching in the answer eval: the model must not report an outdated rate as the current one.
 
 ## Design decisions
 
